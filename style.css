@@ -1,0 +1,46 @@
+body{
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    margin: 0;
+    background:radial-gradient(#a600ff,#3a359d,#382c5c,#27192d);   
+}
+.clicker-app{
+    position: relative;
+    margin-top: 10%;
+    margin-left: 40%;
+    border-radius: 5%;
+    background-color: black;
+    height: 300px;
+    width: 200px;
+}
+
+#counter{
+    font-family: "Arial Black";
+    font-size: 50px;
+    color: #e7f6c7;
+    margin-left: 36%;
+    margin-bottom: 10%;
+}
+.btn1{
+    border-radius: 5%;
+
+    font-family: "Arial Black";
+    color: wheat;
+    font-size: 32px;
+    background-color: #31143e;
+    cursor: pointer;
+    min-height: 1vh;
+    height: 100px;
+    width: 200px
+}
+.btn2{
+    border-radius: 5%;
+    font-family: "Arial Black";
+    color: wheat;
+    font-size: 32px;
+    background-color: #31143e;
+    cursor: pointer;
+    height: 100px;
+    width: 200px;
+
+}
