@@ -12,4 +12,4 @@ let growCounter = function(){
 let resetCounter = function(){
     count = 0;
     updateCounter();
-}
+};
